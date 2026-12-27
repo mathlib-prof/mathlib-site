@@ -18,7 +18,7 @@ title: SNT
 ## 🌐 Thèmes
 
 - [Internet](themes/internet/)
+- [Réseaux sociaux](themes/reseaux-sociaux/)
 - [Web](themes/web/)
 - [Données structurées](themes/donnees-structurees/)
-- [Réseaux sociaux](themes/reseaux-sociaux/)
 - [Photographie numérique](themes/photographie-numerique/)
